@@ -20,8 +20,8 @@ in {
 
       settings = {
         npmCommand = ["bun"];
-        defaultProvider = "antigravity";
-        defaultModel = "gemini-4-hydrogen";
+        defaultProvider = "e-infra";
+        defaultModel = "kimi-k3.1-pro";
         theme = "catppuccin-tui-macchiato";
         quietStartup = true;
         enableInstallTelemetry = false;
@@ -39,7 +39,6 @@ in {
           );
 
         packages = [
-          "npm:pi-antigravity"
           "npm:pi-image-tools"
           "npm:pi-web-access"
           "git:github.com/Ev357/pi-vimmode@fix-agent-directory-config"
