@@ -1,12 +1,9 @@
 {pkgs, ...}: {
   services = {
     nextcloud = {
-      package = pkgs.nextcloud34;
+      package = pkgs.nextcloud35;
       hostName = "nextcloud";
-      config = {
-        dbtype = "sqlite";
-        adminpassFile = "/etc/nextcloud-admin-pass";
-      };
+      config.dbtype = "sqlite";
       settings = {
         trusted_domains = [
           "nextcloud.sophie-local.evest.dev"

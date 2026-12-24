@@ -490,6 +490,28 @@
         "type": "github"
       }
     },
+    "freesmlauncher": {
+      "inputs": {
+        "libnbtplusplus": "libnbtplusplus",
+        "nix-filter": "nix-filter",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797870593,
+        "narHash": "sha256-44VEw6gJGh+Ia1Z/dBwPKg9o44CaILi1uYduwk/RpyM=",
+        "owner": "freesmteam",
+        "repo": "freesmlauncher",
+        "rev": "01e9fa6a908dcdac8f02f067f77d42332270342e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "freesmteam",
+        "repo": "freesmlauncher",
+        "type": "github"
+      }
+    },
     "fromYaml": {
       "flake": false,
       "locked": {
@@ -636,6 +658,22 @@
         "type": "github"
       }
     },
+    "libnbtplusplus": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1772016279,
+        "narHash": "sha256-7itkptyjoRcXfGLwg1/jxajetZ3a4mDc66+w4X6yW8s=",
+        "owner": "FreesmTeam",
+        "repo": "libnbtplusplus",
+        "rev": "687e43031df0dc641984b4256bcca50d5b3f7de3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "FreesmTeam",
+        "repo": "libnbtplusplus",
+        "type": "github"
+      }
+    },
     "mpvpaper-stop-rs": {
       "inputs": {
         "crane": "crane_2",
@@ -697,6 +735,21 @@
       "original": {
         "owner": "nix-darwin",
         "repo": "nix-darwin",
+        "type": "github"
+      }
+    },
+    "nix-filter": {
+      "locked": {
+        "lastModified": 1791915028,
+        "narHash": "sha256-/vtxTQyuha8ssLhL5a1zsHoZM8R5gwWXZNun5CG+DrQ=",
+        "owner": "numtide",
+        "repo": "nix-filter",
+        "rev": "f54d82f341662c8b5c3ae92e614fe0a8c256b995",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "nix-filter",
         "type": "github"
       }
     },
@@ -1203,6 +1256,7 @@
     "root": {
       "inputs": {
         "fenix": "fenix",
+        "freesmlauncher": "freesmlauncher",
         "home-manager": "home-manager",
         "lanzaboote": "lanzaboote",
         "mpvpaper-stop-rs": "mpvpaper-stop-rs",

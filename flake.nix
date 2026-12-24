@@ -74,6 +74,10 @@
       url = "github:noamsto/nix-amd-ai";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    freesmlauncher = {
+      url = "github:freesmteam/freesmlauncher";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = {
@@ -112,7 +116,17 @@
         pkgs = nixpkgs.legacyPackages."x86_64-linux";
 
         modules = [
-          ./hosts/sophie/home.nix
+          ./hosts/sophie/home/evest.nix
+        ];
+
+        extraSpecialArgs = {inherit inputs;};
+      };
+
+      "mitochondrie@sophie" = home-manager.lib.homeManagerConfiguration {
+        pkgs = nixpkgs.legacyPackages."x86_64-linux";
+
+        modules = [
+          ./hosts/sophie/home/mitochondrie.nix
         ];
 
         extraSpecialArgs = {inherit inputs;};

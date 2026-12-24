@@ -43,6 +43,9 @@
     prowlarr.enable = true;
     seerr.enable = true;
     tdarr.enable = true;
+
+    desktopManager.plasma6.enable = true;
+    displayManager.plasma-login-manager.enable = true;
   };
 
   virtualisation.libvirtd.enable = true;
@@ -60,6 +63,12 @@
       "evest" = {
         isNormalUser = true;
         extraGroups = ["wheel" "networkmanager" "media" "libvirtd"];
+        shell = pkgs.nushell;
+        initialPassword = "12345678";
+      };
+      "mitochondrie" = {
+        isNormalUser = true;
+        extraGroups = ["wheel" "networkmanager" "media"];
         shell = pkgs.nushell;
         initialPassword = "12345678";
       };
