@@ -10,7 +10,7 @@
   home = {
     username = "mitochondrie";
     homeDirectory = "/home/mitochondrie";
-    stateVersion = "27.05";
+    stateVersion = "26.11";
 
     packages = [
       inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.freesmlauncher
